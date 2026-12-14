@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-2.apk",
-  "notes": "تحديث داخل التطبيق، سجل التشخيص، قاعدة المراوح الذكية، اتصال OBD أسرع، الوضع الليلي حسب الغروب، الويدجت"
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-3.apk",
+  "notes": "الوضع الليلي مع الأنوار، الويدجت بالسحب والإضافة والحذف، اختيار المشغّل، السرعة من GPS، ساعة 12، إصلاح إطفاء المراوح بالغلط، إعادة تشغيل البلوتوث التلقائية، سجل أدق"
 }
