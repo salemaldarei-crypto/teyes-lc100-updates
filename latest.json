@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "",
-  "notes": "Placeholder - first real update will replace this file."
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-2.apk",
+  "notes": "تحديث داخل التطبيق، سجل التشخيص، قاعدة المراوح الذكية، اتصال OBD أسرع، الوضع الليلي حسب الغروب، الويدجت"
 }
