@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-4.apk",
-  "notes": "المراوح تنطفئ بعد 3 ثوان من توقف الكمبروسر، الشاشة بطاقات مستقلة (حذف/إضافة/نقل/تكبير، والخريطة قابلة للحذف)، إصلاح إطفاء المراوح بالغلط أثناء الفحص، حرارة الخارج تجريبي، تسجيل تغييرات الأكواد للدبل والدفلوك"
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-5.apk",
+  "notes": "تصميم جديد: خطوط احترافية، أشكال متعددة لكل بطاقة (ساعة، موسيقى، مراوح، سرعة). إطفاء المراوح عند إطفاء السيارة، المراوح بعد إطفاء المكيف، إصلاح بلوتوث الشاشة، حذف بطاقة الحرارة"
 }
