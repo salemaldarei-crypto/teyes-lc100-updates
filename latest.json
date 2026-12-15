@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-3.apk",
-  "notes": "الوضع الليلي مع الأنوار، الويدجت بالسحب والإضافة والحذف، اختيار المشغّل، السرعة من GPS، ساعة 12، إصلاح إطفاء المراوح بالغلط، إعادة تشغيل البلوتوث التلقائية، سجل أدق"
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-4.apk",
+  "notes": "المراوح تنطفئ بعد 3 ثوان من توقف الكمبروسر، الشاشة بطاقات مستقلة (حذف/إضافة/نقل/تكبير، والخريطة قابلة للحذف)، إصلاح إطفاء المراوح بالغلط أثناء الفحص، حرارة الخارج تجريبي، تسجيل تغييرات الأكواد للدبل والدفلوك"
 }
