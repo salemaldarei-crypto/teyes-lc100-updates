@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-7.apk",
-  "notes": "إصلاح سبب مشكلة اتصال OBD (اتصالان في نفس الوقت)، بروتوكول وجهاز واحد، قاعدة المراوح 35/50 ثانية + 90 ثانية، إصلاح إطفاء المحرك، إصلاح التحكم بيوتيوب ميوزك، المساعد باللهجة الإماراتية"
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-8.apk",
+  "notes": "إطفاء المراوح عند إطفاء المحرك بالفولت مباشرة (قراءتان خلال ربع ثانية) + كل إصلاحات 1.1.5"
 }
