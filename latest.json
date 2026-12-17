@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-8.apk",
-  "notes": "إطفاء المراوح عند إطفاء المحرك بالفولت مباشرة (قراءتان خلال ربع ثانية) + كل إصلاحات 1.1.5"
+  "versionCode": 9,
+  "versionName": "1.1.7",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-9.apk",
+  "notes": "قاعدة المراوح: الأولى 35 ث -> 100 ث وتتجدد، الثانية 50 ث مع الأولى، حرارة المحرك للثانية فقط"
 }
