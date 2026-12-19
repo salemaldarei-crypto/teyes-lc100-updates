@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-10.apk",
-  "notes": "إصلاح النسخة المزدوجة (سبب مشاكل الاتصال)، المراوح بعد OBD، تجاهل الفولت 3 ث بعد تشغيل مروحة، إعادة الأوامر المرفوضة، مشغل أغاني داخل التطبيق، تقديم الأغنية"
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-11.apk",
+  "notes": "قائمة اختيار المصدر (ومنها مشغل التطبيق) صارت في كل أشكال بطاقة الموسيقى"
 }
