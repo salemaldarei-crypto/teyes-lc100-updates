@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-11.apk",
-  "notes": "قائمة اختيار المصدر (ومنها مشغل التطبيق) صارت في كل أشكال بطاقة الموسيقى"
+  "versionCode": 12,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-12.apk",
+  "notes": "المروحة الأولى 100 ثانية بعد فصل الكمبريسر، الثانية تطفي بعد تشغيل أقل من 50 ثانية، حدود ثابتة 35/50، تسجيل دراسة المكيف لكل تشغيل"
 }
