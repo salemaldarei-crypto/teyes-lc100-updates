@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-12.apk",
-  "notes": "المروحة الأولى 100 ثانية بعد فصل الكمبريسر، الثانية تطفي بعد تشغيل أقل من 50 ثانية، حدود ثابتة 35/50، تسجيل دراسة المكيف لكل تشغيل"
+  "versionCode": 13,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-13.apk",
+  "notes": "تصليح تسجيل دراسة المكيف: التأخير القصير في OBD ما يقطع التشغيل، وحالة المراوح تنكتب بعد قاعدة المراوح"
 }
