@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-13.apk",
-  "notes": "تصليح تسجيل دراسة المكيف: التأخير القصير في OBD ما يقطع التشغيل، وحالة المراوح تنكتب بعد قاعدة المراوح"
+  "versionCode": 14,
+  "versionName": "1.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-14.apk",
+  "notes": "أزرار الإضاءة الخارجية يمين ويسار تحت بطاقة المراوح، وتسجيل حالة جهاز المراوح كاملة"
 }
