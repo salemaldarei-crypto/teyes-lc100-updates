@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-15.apk",
-  "notes": "تصميم زجاجي جديد على أسلوب Apple، وأزرار الإضاءة: اليسار يسار واليمين يمين بأيقونة المصباح الأمامي"
+  "versionCode": 17,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-17.apk",
+  "notes": "صحة السيارة: تذكير الصيانة، سجل كل رحلة، تحليل يتعلم الطبيعي لسيارتك وينبه قبل المشكلة، مقارنة بمواصفات المصنع، رفع السجل تلقائياً للتحليل، ورسم بياني لآخر 30 دقيقة"
 }
