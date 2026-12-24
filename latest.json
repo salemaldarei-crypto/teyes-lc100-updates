@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-17.apk",
-  "notes": "صحة السيارة: تذكير الصيانة، سجل كل رحلة، تحليل يتعلم الطبيعي لسيارتك وينبه قبل المشكلة، مقارنة بمواصفات المصنع، رفع السجل تلقائياً للتحليل، ورسم بياني لآخر 30 دقيقة"
+  "versionCode": 19,
+  "versionName": "1.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-19.apk",
+  "notes": "دمج البطاقات والتقليب بينها بأربع حركات وتقليب تلقائي، شكل أرقام للرسم البياني، تسجيل نزول الدورات ثانية بثانية، تصليح العداد والأكواد"
 }
