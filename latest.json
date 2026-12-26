@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-19.apk",
-  "notes": "دمج البطاقات والتقليب بينها بأربع حركات وتقليب تلقائي، شكل أرقام للرسم البياني، تسجيل نزول الدورات ثانية بثانية، تصليح العداد والأكواد"
+  "versionCode": 21,
+  "versionName": "1.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/salemaldarei-crypto/teyes-lc100-updates/main/apk/app-21.apk",
+  "notes": "المراوح ما تطفي مع الدورات المنخفضة، اتصال المراوح بعد التحديث على طول، تصليح تنبيهات الدورات، زر مسح التنبيهات، تجربة أوامر الأكواد"
 }
